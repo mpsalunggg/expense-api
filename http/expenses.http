@@ -1,0 +1,43 @@
+### Get All Expenses
+GET http://localhost:8080/api/v1/expenses
+
+###
+
+### Get Expense by ID
+GET http://localhost:8080/api/v1/expenses/1
+
+###
+
+### Create New Expense
+POST http://localhost:8080/api/v1/expenses
+Content-Type: application/json
+
+{
+  "title": "Makan siang",
+  "amount": 50000,
+  "category": "Food",
+  "description": "makan siang bersama",
+  "occurred_at": "2025-08-22T09:00:00Z"
+}
+
+###
+
+
+### Update Expense
+PUT http://localhost:8080/api/v1/expenses/1
+Content-Type: application/json
+
+{
+  "title": "Updated Lunch",
+  "amount": 75000,
+  "category": "Food",
+  "description": "Updated business lunch with client",
+  "occurred_at": "2024-01-15T12:30:00Z"
+}
+
+###
+
+### Delete Expense
+DELETE http://localhost:8080/api/v1/expenses/3
+
+###
